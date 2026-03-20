@@ -1,0 +1,46 @@
+\section{Conclusion}
+
+\begin{frame}{Is FL a good fit for collaboration?}
+
+  \begin{block}{Yes it is!}
+    \begin{itemize}
+      \item Can effectively propagate knowledge on attack classes across clients~\footcite{lavaur_icdcs_demo_2024}.
+      \item Specificities of the IDS use case protects it against some forms of poisoning~\eiffel.
+      \item Quality guarantees are possible, at the cost of scalability~\radar.
+    \end{itemize}
+  \end{block}
+
+  \pause
+  \begin{block}{But\dots}
+    \begin{itemize}[<+->]
+      \item Heterogeneity of data and objectives is a major issue~\slr; due to intrusion detection itself (\eg, complex platform-specific attack scenarios, client-specific classification).
+      \item FL lacks interpretability from both the model and the aggregation process.
+    \end{itemize}
+  \end{block}
+  % \begin{itemize}[<+->]
+  %   \item Federated learning can indeed be used as a mean of collaboration for intrusion detection, but suffers from data- and objectives heterogeneity \slr. 
+  %   \item It opens new attack vectors with poisoning, especially in heterogeneous settings, although bigger federation mitigate this risk \eiffel\onslide<+->; quality guarantees are possible in this setting but scale poorly \radar.
+  %   \item Existing results are biased due to the lack of realistic datasets, which constraint-based generation can help mitigate \feditn. 
+  %   \item Using logic reasoning over telemetry data can help link events together, but does not scale~\logic, and cannot provide confidential distributed reasoning.
+  % \end{itemize}
+\end{frame}
+
+\begin{frame}{Where to?}
+  \stepcounter{beamerpauses}
+  \begin{block}{\centering Collaborative \alert{neural-symbolic} reasoning}
+    \begin{itemize}[<+->]
+      \item \alert{Simpler} (federated) learning objectives, which are more robust to heterogeneity and poisoning.
+      \item Use logic reasoning for \alert{interpretable} decision-making, with distributed representation learning to provide \alert{confidential} entity resolution across organizations.
+      %\item Pursue the development of \alert{independent} datasets.
+    \end{itemize}
+  \end{block}
+
+  \onslide<+->
+  \bigskip\centering\rule{.4\textwidth}{.4pt}
+  
+  \medskip\Large \alert{Thank you!}
+  
+  \medskip\normalfont\tt
+  leo.lavaur@uni.lu | leolavaur.re
+
+\end{frame}
